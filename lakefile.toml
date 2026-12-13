@@ -1,0 +1,5 @@
+name = "doubao-nobel-peace-brigades-accompaniment-peace-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
